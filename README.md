@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/mayank34000/LeetCode/tree/master/0198-house-robber) |
 | [0455-assign-cookies](https://github.com/mayank34000/LeetCode/tree/master/0455-assign-cookies) |
 | [0682-baseball-game](https://github.com/mayank34000/LeetCode/tree/master/0682-baseball-game) |
+| [0746-min-cost-climbing-stairs](https://github.com/mayank34000/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0989-add-to-array-form-of-integer](https://github.com/mayank34000/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/mayank34000/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mayank34000/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/mayank34000/LeetCode/tree/master/0022-generate-parentheses) |
 | [0198-house-robber](https://github.com/mayank34000/LeetCode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/mayank34000/LeetCode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/mayank34000/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
