@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/mayank34000/LeetCode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/mayank34000/LeetCode/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/mayank34000/LeetCode/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/mayank34000/LeetCode/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mayank34000/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/mayank34000/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0509-fibonacci-number](https://github.com/mayank34000/LeetCode/tree/master/0509-fibonacci-number) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/mayank34000/LeetCode/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/mayank34000/LeetCode/tree/master/0010-regular-expression-matching) |
+| [0050-powx-n](https://github.com/mayank34000/LeetCode/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/mayank34000/LeetCode/tree/master/0509-fibonacci-number) |
 ## Graph Theory
 |  |
