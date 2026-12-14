@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mayank34000/LeetCode/tree/master/0001-two-sum) |
+| [0045-jump-game-ii](https://github.com/mayank34000/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/mayank34000/LeetCode/tree/master/0049-group-anagrams) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mayank34000/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/mayank34000/LeetCode/tree/master/0198-house-robber) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/mayank34000/LeetCode/tree/master/0045-jump-game-ii) |
 | [0455-assign-cookies](https://github.com/mayank34000/LeetCode/tree/master/0455-assign-cookies) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/mayank34000/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mayank34000/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/mayank34000/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/mayank34000/LeetCode/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/mayank34000/LeetCode/tree/master/0045-jump-game-ii) |
 | [0198-house-robber](https://github.com/mayank34000/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mayank34000/LeetCode/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/mayank34000/LeetCode/tree/master/0509-fibonacci-number) |
