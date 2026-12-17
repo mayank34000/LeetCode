@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/mayank34000/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/mayank34000/LeetCode/tree/master/0049-group-anagrams) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mayank34000/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/mayank34000/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/mayank34000/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mayank34000/LeetCode/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mayank34000/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/mayank34000/LeetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/mayank34000/LeetCode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/mayank34000/LeetCode/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/mayank34000/LeetCode/tree/master/0844-backspace-string-compare) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/mayank34000/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mayank34000/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/mayank34000/LeetCode/tree/master/0168-excel-sheet-column-title) |
+| [0189-rotate-array](https://github.com/mayank34000/LeetCode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/mayank34000/LeetCode/tree/master/0509-fibonacci-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/mayank34000/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
 | [1201-ugly-number-iii](https://github.com/mayank34000/LeetCode/tree/master/1201-ugly-number-iii) |
